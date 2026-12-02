@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | Project | How FAIR is the metadata of geoscience datasets in German repositories? |
-| Responsible | Hamed Jamalzehi, M.Sc. student Geodesy and Geoinformation Science, TU Berlin |
+| Responsible | Hamed Jamalzehi, Graduate. student Geodesy and Geoinformation Science, TU Berlin |
 | Period | November 2026 (pilot) |
 | Version | 1.0 |
 
