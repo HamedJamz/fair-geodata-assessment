@@ -93,5 +93,4 @@ its indicators passed; the overall score is the share of all 18 indicators passe
 Code: MIT (`LICENSE`). Tables, figures and documents: CC BY 4.0. DataCite metadata are CC0.
 Please cite via `CITATION.cff`. Research data management of this project: [`docs/DMP.md`](docs/DMP.md).
 
-Developed with the support of an AI coding assistant (Claude); design decisions, checks and
-interpretation are the author's responsibility.
+
