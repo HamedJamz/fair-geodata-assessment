@@ -20,7 +20,7 @@ INDICATORS = {
     "F1_doi_findable":      ("F", "DOI registered & findable", "DOI state is 'findable'"),
     "F2_description":       ("F", "Description >= 100 chars", "at least one description of 100+ characters"),
     "F2_keywords":          ("F", "Keywords", "at least one subject/keyword"),
-    "F2_creator_pid":       ("F", "Creator PID (ORCID)", "at least one creator has a persistent identifier"),
+    "F2_creator_pid":       ("F", "Creator identifier", "at least one creator has an identifier of any scheme"),
     "F2_spatial_coverage":  ("F", "Spatial coverage", "at least one geoLocation"),
     "F2_temporal_coverage": ("F", "Temporal coverage", "a date of type Collected or Coverage"),
     "A1_landing_page":      ("A", "Landing page URL (https)", "registered URL uses https"),
@@ -28,13 +28,18 @@ INDICATORS = {
     "I1_format_declared":   ("I", "File format declared", "at least one format"),
     "I2_controlled_vocab":  ("I", "Keywords from vocabulary", "a subject with scheme or URI"),
     "I3_related_ids":       ("I", "Linked to other objects", "at least one relatedIdentifier"),
-    "I3_affiliation_pid":   ("I", "Affiliation PID (ROR)", "a creator affiliation with identifier"),
+    "I3_affiliation_pid":   ("I", "Affiliation identifier", "a creator affiliation has an identifier of any scheme"),
     "R1_license":           ("R", "License stated", "rightsList not empty"),
     "R1_license_machine":   ("R", "License machine-readable", "rights with URI or SPDX identifier"),
     "R1_license_open":      ("R", "Open license (CC0/BY/BY-SA)", "license is CC0, CC BY, CC BY-SA or ODC equivalent"),
     "R1_provenance":        ("R", "Provenance information", "Methods description or provenance relation"),
     "R1_funding":           ("R", "Funding reference", "at least one fundingReference"),
     "R1_schema_v4":         ("R", "DataCite schema 4.x", "metadata follow DataCite kernel 4"),
+}
+# Which scheme the identifiers belong to. Reported next to the indicators, not part of the score.
+SCHEMES = {
+    "creator_orcid":   ("F2_creator_pid", "at least one creator has an ORCID iD"),
+    "affiliation_ror": ("I3_affiliation_pid", "a creator affiliation has a ROR ID"),
 }
 PRINCIPLES = {"F": "Findable", "A": "Accessible", "I": "Interoperable", "R": "Reusable"}
 
@@ -89,6 +94,21 @@ def assess(attributes: dict) -> dict:
     }
     assert set(res) == set(INDICATORS)
     return {k: int(bool(v)) for k, v in res.items()}
+
+
+def identifier_schemes(attributes: dict) -> dict:
+    """Return {scheme_id: 0|1}: do the creator and affiliation identifiers include ORCID / ROR?
+
+    The identifier itself is tested, because the scheme name is free text in DataCite.
+    """
+    creators = _lst(attributes or {}, "creators")
+    creator_ids = [f"{n.get('nameIdentifierScheme') or ''} {n['nameIdentifier']}".lower()
+                   for c in creators for n in (c.get("nameIdentifiers") or []) if n.get("nameIdentifier")]
+    affiliation_ids = [f"{x.get('affiliationIdentifierScheme') or ''} {x['affiliationIdentifier']}".lower()
+                       for c in creators for x in (c.get("affiliation") or [])
+                       if isinstance(x, dict) and x.get("affiliationIdentifier")]
+    return {"creator_orcid": int(any("orcid" in i for i in creator_ids)),
+            "affiliation_ror": int(any("ror" in i.split()[0] or "ror.org" in i for i in affiliation_ids))}
 
 
 def scores(ind: dict) -> dict:

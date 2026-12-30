@@ -3,6 +3,7 @@
 - Harvest date (UTC): 2026-11-16T21:02:36+00:00
 - Datasets assessed: 300 from 6 repositories
 - Mean overall score (pooled sample): 52.8 / 100
+- Mean weighted by repository size: 71.5 / 100 (97 % of all datasets belong to PANGAEA)
 - F-UJI cross-check: not run (optional step 3).
 
 ## Mean scores per repository
@@ -17,13 +18,27 @@
 | BGR                              |           50 |      50.3 |      50   |      37.5 |      22.7 |         38.2 |       27.8 |       61.1 |
 | All repositories (pooled sample) |          300 |      56.8 |      67.2 |      47.3 |      47.6 |         52.8 |       22.2 |      100   |
 
+## Sampling uncertainty of the overall score (95 % bootstrap interval)
+
+- PANGAEA: 72.3 (69.5-75.3)
+- GFZ Data Services: 38.3 (31.8-45.6)
+- WDCC (DKRZ): 50.4 (45.5-55.2)
+- BonaRes (ZALF): 58.0 (56.0-59.8)
+- UFZ Data Portal: 59.2 (58.3-60.0)
+- BGR: 38.2 (34.7-41.9)
+
+## Identifier schemes (pooled, % of datasets)
+
+- Creator identifier of any scheme: 35.0 %; ORCID: 31.7 %
+- Affiliation identifier of any scheme: 35.3 %; ROR: 33.7 %
+
 ## Weakest indicators (pooled, % of datasets passing)
 
 - Temporal coverage (F2_temporal_coverage): 9 %
 - Provenance information (R1_provenance): 13 %
 - Funding reference (R1_funding): 20 %
 - Keywords from vocabulary (I2_controlled_vocab): 31 %
-- Creator PID (ORCID) (F2_creator_pid): 35 %
+- Creator identifier (F2_creator_pid): 35 %
 
 ## Strongest indicators (pooled)
 

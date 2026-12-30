@@ -8,7 +8,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from fairgeo.common import RAW, RESULTS, ROOT
-from fairgeo.indicators import assess, scores
+from fairgeo.indicators import assess, identifier_schemes, scores
 
 
 def first_title(a):
@@ -32,7 +32,7 @@ def main():
                          "client_id": cid, "title": first_title(a),
                          "publication_year": a.get("publicationYear"),
                          "license": licenses(a), "citation_count": a.get("citationCount"),
-                         "landing_page": a.get("url"), **ind, **scores(ind)})
+                         "landing_page": a.get("url"), **ind, **scores(ind), **identifier_schemes(a)})
     df = pd.DataFrame(rows)
     RESULTS.mkdir(exist_ok=True)
     df.to_csv(RESULTS / "fair_assessment_table.csv", index=False)

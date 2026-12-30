@@ -1,0 +1,121 @@
+repo,indicator,n,pass_pct,ci95_low,ci95_high
+BGR,F1_doi_findable,50,100.0,92.9,100.0
+BGR,F2_description,50,40.0,27.6,53.8
+BGR,F2_keywords,50,34.0,22.4,47.8
+BGR,F2_creator_pid,50,94.0,83.8,97.9
+BGR,F2_spatial_coverage,50,34.0,22.4,47.8
+BGR,F2_temporal_coverage,50,0.0,0.0,7.1
+BGR,A1_landing_page,50,100.0,92.9,100.0
+BGR,A1_size_declared,50,0.0,0.0,7.1
+BGR,I1_format_declared,50,42.0,29.4,55.8
+BGR,I2_controlled_vocab,50,24.0,14.3,37.4
+BGR,I3_related_ids,50,4.0,1.1,13.5
+BGR,I3_affiliation_pid,50,80.0,67.0,88.8
+BGR,R1_license,50,34.0,22.4,47.8
+BGR,R1_license_machine,50,0.0,0.0,7.1
+BGR,R1_license_open,50,0.0,0.0,7.1
+BGR,R1_provenance,50,2.0,0.4,10.5
+BGR,R1_funding,50,0.0,0.0,7.1
+BGR,R1_schema_v4,50,100.0,92.9,100.0
+BGR,creator_orcid,50,74.0,60.4,84.1
+BGR,affiliation_ror,50,80.0,67.0,88.8
+BonaRes (ZALF),F1_doi_findable,50,100.0,92.9,100.0
+BonaRes (ZALF),F2_description,50,80.0,67.0,88.8
+BonaRes (ZALF),F2_keywords,50,22.0,12.8,35.2
+BonaRes (ZALF),F2_creator_pid,50,2.0,0.4,10.5
+BonaRes (ZALF),F2_spatial_coverage,50,96.0,86.5,98.9
+BonaRes (ZALF),F2_temporal_coverage,50,0.0,0.0,7.1
+BonaRes (ZALF),A1_landing_page,50,100.0,92.9,100.0
+BonaRes (ZALF),A1_size_declared,50,0.0,0.0,7.1
+BonaRes (ZALF),I1_format_declared,50,86.0,73.8,93.0
+BonaRes (ZALF),I2_controlled_vocab,50,12.0,5.6,23.8
+BonaRes (ZALF),I3_related_ids,50,56.0,42.3,68.8
+BonaRes (ZALF),I3_affiliation_pid,50,12.0,5.6,23.8
+BonaRes (ZALF),R1_license,50,98.0,89.5,99.6
+BonaRes (ZALF),R1_license_machine,50,98.0,89.5,99.6
+BonaRes (ZALF),R1_license_open,50,98.0,89.5,99.6
+BonaRes (ZALF),R1_provenance,50,6.0,2.1,16.2
+BonaRes (ZALF),R1_funding,50,86.0,73.8,93.0
+BonaRes (ZALF),R1_schema_v4,50,92.0,81.2,96.8
+BonaRes (ZALF),creator_orcid,50,2.0,0.4,10.5
+BonaRes (ZALF),affiliation_ror,50,12.0,5.6,23.8
+GFZ Data Services,F1_doi_findable,50,100.0,92.9,100.0
+GFZ Data Services,F2_description,50,30.0,19.1,43.8
+GFZ Data Services,F2_keywords,50,28.0,17.5,41.7
+GFZ Data Services,F2_creator_pid,50,24.0,14.3,37.4
+GFZ Data Services,F2_spatial_coverage,50,26.0,15.9,39.6
+GFZ Data Services,F2_temporal_coverage,50,16.0,8.3,28.5
+GFZ Data Services,A1_landing_page,50,100.0,92.9,100.0
+GFZ Data Services,A1_size_declared,50,0.0,0.0,7.1
+GFZ Data Services,I1_format_declared,50,74.0,60.4,84.1
+GFZ Data Services,I2_controlled_vocab,50,28.0,17.5,41.7
+GFZ Data Services,I3_related_ids,50,30.0,19.1,43.8
+GFZ Data Services,I3_affiliation_pid,50,6.0,2.1,16.2
+GFZ Data Services,R1_license,50,30.0,19.1,43.8
+GFZ Data Services,R1_license_machine,50,30.0,19.1,43.8
+GFZ Data Services,R1_license_open,50,26.0,15.9,39.6
+GFZ Data Services,R1_provenance,50,26.0,15.9,39.6
+GFZ Data Services,R1_funding,50,16.0,8.3,28.5
+GFZ Data Services,R1_schema_v4,50,100.0,92.9,100.0
+GFZ Data Services,creator_orcid,50,24.0,14.3,37.4
+GFZ Data Services,affiliation_ror,50,6.0,2.1,16.2
+PANGAEA,F1_doi_findable,50,100.0,92.9,100.0
+PANGAEA,F2_description,50,38.0,25.9,51.8
+PANGAEA,F2_keywords,50,100.0,92.9,100.0
+PANGAEA,F2_creator_pid,50,46.0,33.0,59.6
+PANGAEA,F2_spatial_coverage,50,100.0,92.9,100.0
+PANGAEA,F2_temporal_coverage,50,34.0,22.4,47.8
+PANGAEA,A1_landing_page,50,100.0,92.9,100.0
+PANGAEA,A1_size_declared,50,100.0,92.9,100.0
+PANGAEA,I1_format_declared,50,98.0,89.5,99.6
+PANGAEA,I2_controlled_vocab,50,100.0,92.9,100.0
+PANGAEA,I3_related_ids,50,68.0,54.2,79.2
+PANGAEA,I3_affiliation_pid,50,4.0,1.1,13.5
+PANGAEA,R1_license,50,100.0,92.9,100.0
+PANGAEA,R1_license_machine,50,100.0,92.9,100.0
+PANGAEA,R1_license_open,50,76.0,62.6,85.7
+PANGAEA,R1_provenance,50,28.0,17.5,41.7
+PANGAEA,R1_funding,50,10.0,4.3,21.4
+PANGAEA,R1_schema_v4,50,100.0,92.9,100.0
+PANGAEA,creator_orcid,50,46.0,33.0,59.6
+PANGAEA,affiliation_ror,50,4.0,1.1,13.5
+UFZ Data Portal,F1_doi_findable,50,100.0,92.9,100.0
+UFZ Data Portal,F2_description,50,100.0,92.9,100.0
+UFZ Data Portal,F2_keywords,50,100.0,92.9,100.0
+UFZ Data Portal,F2_creator_pid,50,0.0,0.0,7.1
+UFZ Data Portal,F2_spatial_coverage,50,88.0,76.2,94.4
+UFZ Data Portal,F2_temporal_coverage,50,0.0,0.0,7.1
+UFZ Data Portal,A1_landing_page,50,100.0,92.9,100.0
+UFZ Data Portal,A1_size_declared,50,100.0,92.9,100.0
+UFZ Data Portal,I1_format_declared,50,100.0,92.9,100.0
+UFZ Data Portal,I2_controlled_vocab,50,0.0,0.0,7.1
+UFZ Data Portal,I3_related_ids,50,0.0,0.0,7.1
+UFZ Data Portal,I3_affiliation_pid,50,100.0,92.9,100.0
+UFZ Data Portal,R1_license,50,100.0,92.9,100.0
+UFZ Data Portal,R1_license_machine,50,96.0,86.5,98.9
+UFZ Data Portal,R1_license_open,50,12.0,5.6,23.8
+UFZ Data Portal,R1_provenance,50,0.0,0.0,7.1
+UFZ Data Portal,R1_funding,50,0.0,0.0,7.1
+UFZ Data Portal,R1_schema_v4,50,70.0,56.2,80.9
+UFZ Data Portal,creator_orcid,50,0.0,0.0,7.1
+UFZ Data Portal,affiliation_ror,50,100.0,92.9,100.0
+WDCC (DKRZ),F1_doi_findable,50,100.0,92.9,100.0
+WDCC (DKRZ),F2_description,50,100.0,92.9,100.0
+WDCC (DKRZ),F2_keywords,50,100.0,92.9,100.0
+WDCC (DKRZ),F2_creator_pid,50,44.0,31.2,57.7
+WDCC (DKRZ),F2_spatial_coverage,50,66.0,52.2,77.6
+WDCC (DKRZ),F2_temporal_coverage,50,2.0,0.4,10.5
+WDCC (DKRZ),A1_landing_page,50,6.0,2.1,16.2
+WDCC (DKRZ),A1_size_declared,50,100.0,92.9,100.0
+WDCC (DKRZ),I1_format_declared,50,100.0,92.9,100.0
+WDCC (DKRZ),I2_controlled_vocab,50,20.0,11.2,33.0
+WDCC (DKRZ),I3_related_ids,50,82.0,69.2,90.2
+WDCC (DKRZ),I3_affiliation_pid,50,10.0,4.3,21.4
+WDCC (DKRZ),R1_license,50,70.0,56.2,80.9
+WDCC (DKRZ),R1_license_machine,50,28.0,17.5,41.7
+WDCC (DKRZ),R1_license_open,50,28.0,17.5,41.7
+WDCC (DKRZ),R1_provenance,50,16.0,8.3,28.5
+WDCC (DKRZ),R1_funding,50,6.0,2.1,16.2
+WDCC (DKRZ),R1_schema_v4,50,30.0,19.1,43.8
+WDCC (DKRZ),creator_orcid,50,44.0,31.2,57.7
+WDCC (DKRZ),affiliation_ror,50,0.0,0.0,7.1
