@@ -1,5 +1,12 @@
-__pycache__/
-.pytest_cache/
-.DS_Store
 data/raw/fuji/
+data/refetch/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
 .venv/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
