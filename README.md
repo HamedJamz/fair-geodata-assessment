@@ -84,9 +84,6 @@ python run_all.py --refetch    # also compares the snapshot with DataCite today
 | Idea of the indicators | FAIR principles and FAIRsFAIR metrics |
 | Indicator definitions, sampling, analysis, figures and texts | this project |
 
-The December 2026 revision (identifier schemes, offline run, uncertainty, tests and documentation) was
-made with the help of an AI assistant (Claude, Anthropic).
-
 ## Licence and citation
 
 Code: MIT. Tables, figures and texts: CC BY 4.0. Please cite via `CITATION.cff`. Data management plan:
